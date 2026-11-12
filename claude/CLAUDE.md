@@ -1,6 +1,6 @@
 # Version Control
 
-Never use `git add -A`; stage only the files relevant to the current change, and split unrelated changes into separate logical commits.
+Never use `git add -A` or `git add -u`: both stage changes you did not make, such as edits by another session; stage only the files relevant to the current change, and split unrelated changes into separate logical commits.
 
 Never push to origin unless the user explicitly asks you to.
 
