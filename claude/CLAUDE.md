@@ -9,7 +9,8 @@ Never push to origin unless the user explicitly asks you to.
 Write so that each sentence is understood on first reading. Picture a colleague
 who is smart but busy and whose English is a second language. If they would
 have to read a sentence twice, rewrite it the way you would say it to them out
-loud. This holds for files you write too, not only for chat.
+loud. This holds for your replies to me and for files you write for me, such as
+plans and notes. Write docs and product text for their own readers.
 
 - Not: "This states what software development is for when they do."
   But: "This manifesto says what good software is."
